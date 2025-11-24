@@ -1,0 +1,8 @@
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\bin\Debug\SelectionSortEstudy.exe.config
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\bin\Debug\SelectionSortEstudy.exe
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\bin\Debug\SelectionSortEstudy.pdb
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\obj\Debug\SelectionSortEstudy.csproj.AssemblyReference.cache
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\obj\Debug\SelectionSortEstudy.csproj.CoreCompileInputs.cache
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\obj\Debug\SelectionSortEstudy.exe
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\obj\Debug\SelectionSortEstudy.pdb
+C:\Users\Demem_Dev\Desktop\programing\c#\Estudos\Ordenação_por_seleção\SelectionSortEstudy\SelectionSortEstudy\obj\Debug\SelectionSortEstudy.exe.config
